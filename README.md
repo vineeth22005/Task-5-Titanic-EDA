@@ -1,4 +1,4 @@
-# Task-5-Titanic-EDA
+# Titanic-EDA
 # Titanic Exploratory Data Analysis
 
 ## Objective
